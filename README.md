@@ -148,3 +148,8 @@ The application/integration modules were supplied from Fahim Faisal's work archi
 - [Depth Anything V2 paper](https://arxiv.org/abs/2406.09414): linked by that model card; distinguish the broader model family from the specific checkpoint and conversion used in an application.
 
 A map can be smooth, coloured and three-dimensional while its ruler is still undecided. Matra is about identifying the point at which that ruler enters the calculation.
+
+
+## Licence
+
+[MIT](LICENSE). Use it, change it, and keep my name on it.
